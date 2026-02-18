@@ -1,0 +1,22 @@
+{
+  "app": {
+    "title": "Yedidia Reznik Financial Solutions",
+    "subtitle": "Capital market investments — ask us anything"
+  },
+  "chat": {
+    "emptyTitle": "How can we help you?",
+    "emptyText": "Ask about our services, investing basics, or how to get in touch. For personal advice, we'll connect you with Yedidia.",
+    "inputPlaceholder": "Ask a question...",
+    "send": "Send",
+    "noResponse": "No response.",
+    "connectionError": "Could not reach the server. Please try again or contact us directly.",
+    "roleUser": "You",
+    "roleAssistant": "Assistant"
+  },
+  "common": {
+    "loading": "Loading..."
+  },
+  "footer": {
+    "cta": "For personal advice and a tailored plan, contact Yedidia Reznik."
+  }
+}
